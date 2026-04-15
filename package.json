@@ -1,0 +1,42 @@
+{
+  "name": "safevault",
+  "version": "1.0.0",
+  "description": "A secure Node.js/Express application demonstrating input validation, SQL injection prevention, authentication, and RBAC authorization",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "security",
+    "authentication",
+    "authorization",
+    "rbac",
+    "sql-injection",
+    "xss",
+    "input-validation"
+  ],
+  "author": "SafeVault Security Team",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coveragePathIgnorePatterns": [
+      "/node_modules/"
+    ]
+  }
+}
